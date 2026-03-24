@@ -272,7 +272,7 @@ def main():
         print("最佳策略详细分析")
         print(f"{'='*90}")
 
-        for r in good[:5]:
+        for r in good[:6]:
             print(f"\n>>> {r['desc']} <<<")
             print(f"    测试集: {r['te_t']}笔, 胜率 {r['te_wr']:.1%}, 日均 {r['te_per_day']:.1f}笔")
 
